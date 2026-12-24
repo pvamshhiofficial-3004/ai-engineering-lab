@@ -1,0 +1,1 @@
+spark architecture, explain spark architecture, pyspark interview questions, spark driver and executor, spark job stage task, cluster manager, databricks interview questions, data engineering interview, apache spark, interview ready de
