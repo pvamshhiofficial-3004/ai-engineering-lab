@@ -1,0 +1,43 @@
+Claude Developer Foundations Prep: Q11-20 Explained
+
+Part 2 of 5 in the "Claude Developer Foundations Prep" playlist. This video works through practice questions 11 to 20 (10 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q11. Claude Agent SDK tool loop
+- Q12. Evaluating a model upgrade
+- Q13. Environment-specific API keys
+- Q14. Persistent real-time communication
+- Q15. Claude Code instruction hierarchy
+- Q16. Formalizing testing
+- Q17. Input and output token pricing
+- Q18. Streaming responses
+- Q19. Prompting for schema-constrained output
+- Q20. Reviewing SDK customizations
+
+Chapters:
+0:00 Intro
+0:58 Q11. Claude Agent SDK tool loop
+2:24 Q12. Evaluating a model upgrade
+3:48 Q13. Environment-specific API keys
+4:56 Q14. Persistent real-time communication
+6:13 Q15. Claude Code instruction hierarchy
+7:39 Q16. Formalizing testing
+8:54 Q17. Input and output token pricing
+10:08 Q18. Streaming responses
+11:21 Q19. Prompting for schema-constrained output
+12:35 Q20. Reviewing SDK customizations
+13:54 Answer key and exercise
+
+Next: Part 3 covers questions 21 to 30.
+
+Please note:
+- These are unofficial practice questions from a personal study guide. The answers are independently reasoned explanations, not an official Anthropic answer key, and this is not the official exam.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Some questions are judgement calls about good engineering practice. The video explains the reasoning so you can apply it to similar questions.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions
