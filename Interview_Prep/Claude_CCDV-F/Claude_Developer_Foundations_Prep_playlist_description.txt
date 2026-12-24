@@ -1,0 +1,18 @@
+Playlist title:
+Claude Developer Foundations Prep
+
+Playlist description:
+Practice questions for Claude Developer Foundations, explained one by one. For every question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+5 parts, 53 questions in total:
+Part 1: Q1-10   (sessions, variability, rate limits, refusals, few-shot, validation, tools, threats, prompt iteration)
+Part 2: Q11-20  (Agent SDK, model upgrades, API keys, WebSockets, CLAUDE.md, testing, pricing, streaming, schemas, SDK customizations)
+Part 3: Q21-30  (defensive parsing, built-in vs custom tools, few-shot, refactoring, context engineering, model choice, rollouts, lifecycle, supervisor pattern, Skills vs MCP)
+Part 4: Q31-40  (graph workflows, tool-output pruning, Bedrock, settings.json, format drift, debugging, prompt caching, direct SDK, STDIO, multi-agent failures)
+Part 5: Q41-53  (Claude Code in CI/CD, code review, two-stage workflows, structured JSON, content policy, hooks, configuration, context isolation, document-processing trade-offs, business requirements, API deprecation, orchestrator pattern, tool-schema validation)
+
+Please note: these are unofficial practice questions from a personal study guide. The answers are independently reasoned explanations, not an official Anthropic answer key, and this is not the official exam. This channel is not affiliated with or endorsed by Anthropic. Check the official documentation for current behaviour.
+
+Best way to use it: try each question yourself first, pause before the answer, then compare your reasoning with the explanation.
+
+New to the channel? Interview Ready DE covers Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI interview preparation.
