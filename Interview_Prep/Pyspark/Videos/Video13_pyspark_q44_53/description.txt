@@ -1,6 +1,7 @@
-Q44-53. PySpark Interview Questions: Catalyst and Joins
+PySpark interview questions and answers, Q44 to Q53: reading CSV, star vs snowflake schema, Catalyst optimizer, serialization, salting, mapPartitions, broadcast join.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
 
-Part 5 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q44 to Q53 (10 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+Part 5 of 6 in the "PySpark Interview Questions" playlist (10 questions). It continues the earlier PySpark questions (Q1 to Q3).
 
 Questions covered:
 - Q44. How do you read a CSV with a delimiter?
