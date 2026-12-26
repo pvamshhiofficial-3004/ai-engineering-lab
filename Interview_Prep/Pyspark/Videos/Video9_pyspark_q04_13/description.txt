@@ -1,0 +1,45 @@
+Q4-13. PySpark Interview Questions: Spark Basics
+
+Part 1 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q4 to Q13 (10 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+
+Questions covered:
+- Q4. Why is Spark faster than MapReduce?
+- Q5. Spark vs MapReduce
+- Q6. Why was Spark developed?
+- Q7. What is Spark?
+- Q8. What is PySpark?
+- Q9. What are the characteristics of PySpark?
+- Q10. Features, advantages and disadvantages
+- Q11. What is the Spark driver?
+- Q12. Explain the PySpark architecture
+- Q13. PySpark modules and packages
+
+Chapters:
+0:00 Intro
+1:16 Q4. Why is Spark faster than MapReduce?
+2:04 Q5. Spark vs MapReduce
+2:52 Q6. Why was Spark developed?
+3:38 Q7. What is Spark?
+4:22 Q8. What is PySpark?
+5:12 Q9. What are the characteristics of PySpark?
+6:04 Q10. Features, advantages and disadvantages
+6:52 Q11. What is the Spark driver?
+7:38 Q12. Explain the PySpark architecture
+8:51 Q13. PySpark modules and packages
+9:39 Recap and exercise
+
+Next: Part 2 covers Q14 to Q23.
+
+Please note:
+- Topics follow a PySpark theory study guide by Shubham Wadekar. The explanations, examples and slides were written for this video.
+- Where common study notes are inaccurate or too strong, the video says so:
+- The often-quoted "up to 100x faster than MapReduce" is a best case, not a guarantee. It depends on the job.
+- Small tables (for example the pivot, duplicates and key-count examples) are sample data made up for this video, and the results shown are computed from that data. They are not production data.
+- The PySpark and Spark code on the slides is illustrative and was not run for this video. Defaults and behaviour depend on your Spark version, so check your own cluster and the official documentation.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: Draw the Spark architecture from memory: driver, cluster manager, workers, executors and tasks.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python and Microsoft Fabric.
+
+#PySpark #ApacheSpark #DataEngineering #InterviewQuestions
