@@ -1,6 +1,7 @@
-Q14-23. PySpark Interview Questions: Shuffle and Cache
+PySpark interview questions and answers, Q14 to Q23: SparkContext vs SparkSession, repartition vs coalesce, cache vs persist, broadcast vs accumulator, shuffle, reduceByKey vs groupByKey.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
 
-Part 2 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q14 to Q23 (10 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+Part 2 of 6 in the "PySpark Interview Questions" playlist (10 questions). It continues the earlier PySpark questions (Q1 to Q3).
 
 Questions covered:
 - Q14. What are the Spark components?
