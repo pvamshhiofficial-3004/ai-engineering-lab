@@ -1,0 +1,44 @@
+Q54-62. PySpark Interview Questions: Formats and OOM
+
+Part 6 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q54 to Q62 (9 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+
+Questions covered:
+- Q54. Deploy modes: client vs cluster
+- Q55. What is the spark-submit command?
+- Q56. CSV vs JSON vs Parquet vs ORC vs Avro
+- Q57. How do you handle bad data when reading?
+- Q58. Why do out of memory errors happen?
+- Q59. How do you remove duplicate rows?
+- Q60. Create a SparkSession and SparkContext
+- Q61. Convert between RDD and DataFrame
+- Q62. Read files and common column operations
+
+Chapters:
+0:00 Intro
+1:22 Q54. Deploy modes: client vs cluster
+2:11 Q55. What is the spark-submit command?
+2:51 Q56. CSV vs JSON vs Parquet vs ORC vs Avro
+3:44 Q57. How do you handle bad data when reading?
+4:26 Q58. Why do out of memory errors happen?
+5:16 Q59. How do you remove duplicate rows?
+6:01 Q60. Create a SparkSession and SparkContext
+6:33 Q61. Convert between RDD and DataFrame
+7:11 Q62. Read files and common column operations
+8:38 Recap and exercise
+
+This is the last video in this PySpark theory series.
+
+Please note:
+- Topics follow a PySpark theory study guide by Shubham Wadekar. The explanations, examples and slides were written for this video.
+- Where common study notes are inaccurate or too strong, the video says so:
+- Spark's standalone cluster manager does not support cluster deploy mode for Python applications.
+- Scala syntax such as columns:_* does not apply in PySpark.
+- Small tables (for example the pivot, duplicates and key-count examples) are sample data made up for this video, and the results shown are computed from that data. They are not production data.
+- The PySpark and Spark code on the slides is illustrative and was not run for this video. Defaults and behaviour depend on your Spark version, so check your own cluster and the official documentation.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: Write a spark-submit command for one of your jobs, and say which deploy mode you would use and why.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python and Microsoft Fabric.
+
+#PySpark #ApacheSpark #DataEngineering #InterviewQuestions
