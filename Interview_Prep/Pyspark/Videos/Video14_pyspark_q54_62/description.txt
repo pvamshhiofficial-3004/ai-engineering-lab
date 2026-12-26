@@ -1,6 +1,7 @@
-Q54-62. PySpark Interview Questions: Formats and OOM
+PySpark interview questions and answers, Q54 to Q62: client vs cluster mode, spark-submit, CSV vs Parquet vs ORC vs Avro, bad data, out of memory, remove duplicates.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
 
-Part 6 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q54 to Q62 (9 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+Part 6 of 6 in the "PySpark Interview Questions" playlist (9 questions). It continues the earlier PySpark questions (Q1 to Q3).
 
 Questions covered:
 - Q54. Deploy modes: client vs cluster
