@@ -1,45 +1,40 @@
-Q4-13. PySpark Interview Questions: Spark Basics
+Claude Developer Foundations practice questions 33 to 40 (Set 2): model pinning, deprecations, model migration, evaluation design, LLM judges, regressions, model cost.
+Every question shows the scenario and four options, then the correct answer and why each of the other options is not correct.
 
-Part 1 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q4 to Q13 (10 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+Set 2, part 5 of 6, in the "Claude Developer Foundations Prep" playlist (Set 1 has 53 questions in 5 videos). This video works through original practice questions 33 to 40 (8 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
 
 Questions covered:
-- Q4. Why is Spark faster than MapReduce?
-- Q5. Spark vs MapReduce
-- Q6. Why was Spark developed?
-- Q7. What is Spark?
-- Q8. What is PySpark?
-- Q9. What are the characteristics of PySpark?
-- Q10. Features, advantages and disadvantages
-- Q11. What is the Spark driver?
-- Q12. Explain the PySpark architecture
-- Q13. PySpark modules and packages
+- Q33. Which model identifier belongs in production?
+- Q34. A deprecation notice arrives
+- Q35. Planning a model migration
+- Q36. Scoring several qualities of an answer
+- Q37. Comparing two prompt versions fairly
+- Q38. Testing that a tool is not called when it should not be
+- Q39. Output broke after a prompt update
+- Q40. Matching model size to the task
 
 Chapters:
 0:00 Intro
-1:16 Q4. Why is Spark faster than MapReduce?
-2:04 Q5. Spark vs MapReduce
-2:52 Q6. Why was Spark developed?
-3:38 Q7. What is Spark?
-4:22 Q8. What is PySpark?
-5:12 Q9. What are the characteristics of PySpark?
-6:04 Q10. Features, advantages and disadvantages
-6:52 Q11. What is the Spark driver?
-7:38 Q12. Explain the PySpark architecture
-8:51 Q13. PySpark modules and packages
-9:39 Recap and exercise
+1:01 Q33. Which model identifier belongs in production?
+2:20 Q34. A deprecation notice arrives
+3:33 Q35. Planning a model migration
+4:50 Q36. Scoring several qualities of an answer
+6:06 Q37. Comparing two prompt versions fairly
+7:24 Q38. Testing that a tool is not called when it should not be
+8:41 Q39. Output broke after a prompt update
+9:56 Q40. Matching model size to the task
+11:15 Answer key and exercise
 
-Next: Part 2 covers Q14 to Q23.
+Next: Part 6 covers questions 41 to 48.
 
 Please note:
-- Topics follow a PySpark theory study guide by Shubham Wadekar. The explanations, examples and slides were written for this video.
-- Where common study notes are inaccurate or too strong, the video says so:
-- The often-quoted "up to 100x faster than MapReduce" is a best case, not a guarantee. It depends on the job.
-- Small tables (for example the pivot, duplicates and key-count examples) are sample data made up for this video, and the results shown are computed from that data. They are not production data.
-- The PySpark and Spark code on the slides is illustrative and was not run for this video. Defaults and behaviour depend on your Spark version, so check your own cluster and the official documentation.
+- These are original practice questions written for this channel, in a scenario style. They are not the real exam and not an official Anthropic answer key. The answers are independently reasoned explanations.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Company names and scenarios are fictional. Features, names and defaults change over time, so check the official Claude documentation for current behaviour.
 - The voiceover in this video is synthetic (AI-generated).
 
-Practice exercise: Draw the Spark architecture from memory: driver, cluster manager, workers, executors and tasks.
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
 
-Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python and Microsoft Fabric.
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
 
-#PySpark #ApacheSpark #DataEngineering #InterviewQuestions
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions
