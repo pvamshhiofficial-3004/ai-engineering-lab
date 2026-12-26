@@ -1,6 +1,7 @@
-Q34-43. PySpark Interview Questions: Data Skew and DAG
+PySpark interview questions and answers, Q34 to Q43: Spark schema, groupBy, DAG and lineage, PySpark vs pandas, data skew and how to fix it, optimization techniques.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
 
-Part 4 of 6 in the "PySpark Interview Questions" playlist. This video explains interview questions Q34 to Q43 (10 questions) in plain language, with a diagram, table or short code sample for each. It continues the earlier PySpark questions (Q1 to Q3).
+Part 4 of 6 in the "PySpark Interview Questions" playlist (10 questions). It continues the earlier PySpark questions (Q1 to Q3).
 
 Questions covered:
 - Q34. What is a Spark schema?
