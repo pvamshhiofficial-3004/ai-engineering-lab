@@ -1,0 +1,40 @@
+Claude Developer Foundations practice questions 1 to 8 (Set 2): PreToolUse hook, hooks, workflow vs agent, the tool-use loop, tool results, human approval, read-only subagents, headless sessions.
+Every question shows the scenario and four options, then the correct answer and why each of the other options is not correct.
+
+Set 2, part 1 of 6, in the "Claude Developer Foundations Prep" playlist (Set 1 has 53 questions in 5 videos). This video works through original practice questions 1 to 8 (8 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q1. Blocking a risky shell command every time
+- Q2. Choosing between a workflow and an agent
+- Q3. When does the agent loop stop?
+- Q4. Returning results for parallel tool calls
+- Q5. A tool call times out
+- Q6. Approval before a delete action
+- Q7. A read-only code review subagent
+- Q8. Continuing a headless Claude Code session
+
+Chapters:
+0:00 Intro
+1:00 Q1. Blocking a risky shell command every time
+2:23 Q2. Choosing between a workflow and an agent
+3:56 Q3. When does the agent loop stop?
+5:28 Q4. Returning results for parallel tool calls
+6:57 Q5. A tool call times out
+8:16 Q6. Approval before a delete action
+9:39 Q7. A read-only code review subagent
+11:00 Q8. Continuing a headless Claude Code session
+12:22 Answer key and exercise
+
+Next: Part 2 covers questions 9 to 16.
+
+Please note:
+- These are original practice questions written for this channel, in a scenario style. They are not the real exam and not an official Anthropic answer key. The answers are independently reasoned explanations.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Company names and scenarios are fictional. Features, names and defaults change over time, so check the official Claude documentation for current behaviour.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions

@@ -1,0 +1,35 @@
+Q3. PySpark Interview: Handling Corrupted Records
+
+How do you handle corrupted records in PySpark? In this video you will learn what a corrupted record is, compare the three read modes (PERMISSIVE, DROPMALFORMED and FAILFAST), and see how to save the good and bad records in different locations. We use a small 5-record sample where the field count does not always match the header.
+
+What you will learn:
+- What counts as a corrupted record in a CSV file
+- How PERMISSIVE, DROPMALFORMED and FAILFAST behave
+- How to store only the good records with DROPMALFORMED
+- How to keep the bad records with the _corrupt_record column
+- The Databricks badRecordsPath option, and common mistakes
+
+Chapters:
+0:00 Intro
+0:36 The interview question
+0:53 What is a corrupted record
+1:26 Sample data and field counts
+1:58 The three read modes
+2:21 What each mode returns
+2:46 Store the good records
+3:05 Store the corrupted records
+3:36 badRecordsPath on Databricks
+4:01 Common mistakes
+4:24 Recap and exercise
+
+Please note:
+- The records are small sample data from the source notes, not production data.
+- The field counts and the expected outcome of each read mode were worked out with plain Python to illustrate the idea. They were not run on Spark.
+- The code on screen is illustrative. Behaviour can vary by Spark version and Databricks runtime, and badRecordsPath is a Databricks option, so check the documentation for your runtime.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: make a small CSV with one extra comma, read it in all three modes, and compare the row counts.
+
+Subscribe to Interview Ready DE for more Data Engineering interview prep: PySpark, Databricks, Azure Data Factory, SQL, Python and Microsoft Fabric.
+
+#PySpark #Databricks #DataEngineering #InterviewPreparation

@@ -1,0 +1,29 @@
+PySpark interview questions explained step by step for aspiring and working data engineers.
+
+Each video takes one question that comes up in PySpark and Databricks interviews, explains the concept in simple language, shows it on a small sample dataset, and ends with a recap and a short practice exercise. The focus is on understanding the idea so you can explain it in your own words and use it at work, not on memorising definitions.
+
+Topics in this playlist (new videos are added over time):
+- Shuffle: narrow vs wide transformations, and how to spot a shuffle in explain() and the Spark UI
+- Lazy evaluation: transformations vs actions
+- Joins: broadcast joins and handling skew
+- repartition vs coalesce
+- Scenario-based questions, such as keeping the latest record per key with window functions
+
+Who this is for:
+- Aspiring data engineers who know basic Python or SQL and are learning PySpark
+- Working IT professionals preparing for data engineering interviews
+- Anyone using Databricks who wants to understand what happens behind the code
+
+How each video is structured:
+1. The interview question and why it is asked
+2. A simple explanation
+3. A small example you can follow
+4. The common mistake to avoid
+5. A recap and one exercise to try yourself
+
+Please note:
+- Datasets in these videos are small samples created for teaching, not production data.
+- Some plans and Spark UI screens are simplified illustrations. Your output may differ depending on your Spark or Databricks runtime version, so always check on your own cluster.
+- Some videos use an AI-generated voiceover.
+
+Subscribe to Interview Ready DE for more Data Engineering interview preparation: PySpark, Databricks, Azure Data Factory, SQL, Python and Microsoft Fabric.

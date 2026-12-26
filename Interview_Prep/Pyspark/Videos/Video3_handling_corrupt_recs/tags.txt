@@ -1,0 +1,1 @@
+pyspark corrupted records, handle corrupted records pyspark, pyspark read modes, permissive dropmalformed failfast, badrecordspath databricks, _corrupt_record, pyspark interview questions, databricks interview questions, data engineering interview, interview ready de

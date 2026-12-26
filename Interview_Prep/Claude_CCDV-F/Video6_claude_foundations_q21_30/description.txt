@@ -1,0 +1,43 @@
+Claude Developer Foundations Prep: Q21-30 Explained
+
+Part 3 of 5 in the "Claude Developer Foundations Prep" playlist. This video works through practice questions 21 to 30 (10 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q21. Defensive parsing
+- Q22. Built-in tool versus custom tool
+- Q23. Few-shot prompting
+- Q24. Refactoring prompt-handling code
+- Q25. Prompt engineering versus context engineering
+- Q26. Choosing a Claude model
+- Q27. Rolling out prompt/configuration changes
+- Q28. Post-launch lifecycle
+- Q29. Manager/supervisor with isolated subagents
+- Q30. Skill versus MCP server
+
+Chapters:
+0:00 Intro
+0:58 Q21. Defensive parsing
+2:09 Q22. Built-in tool versus custom tool
+3:27 Q23. Few-shot prompting
+4:40 Q24. Refactoring prompt-handling code
+5:48 Q25. Prompt engineering versus context engineering
+7:16 Q26. Choosing a Claude model
+8:29 Q27. Rolling out prompt/configuration changes
+9:51 Q28. Post-launch lifecycle
+10:59 Q29. Manager/supervisor with isolated subagents
+12:33 Q30. Skill versus MCP server
+13:58 Answer key and exercise
+
+Next: Part 4 covers questions 31 to 40.
+
+Please note:
+- These are unofficial practice questions from a personal study guide. The answers are independently reasoned explanations, not an official Anthropic answer key, and this is not the official exam.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Some questions are judgement calls about good engineering practice. The video explains the reasoning so you can apply it to similar questions.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions

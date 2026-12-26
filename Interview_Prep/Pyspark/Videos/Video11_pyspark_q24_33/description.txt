@@ -1,0 +1,47 @@
+PySpark interview questions and answers, Q24 to Q33: RDD, transformations and actions, map vs flatMap, DataFrame vs RDD vs Dataset, pivot and unpivot.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
+
+Part 3 of 6 in the "PySpark Interview Questions" playlist (10 questions). It continues the earlier PySpark questions (Q1 to Q3).
+
+Questions covered:
+- Q24. What is an RDD?
+- Q25. How do you create an RDD?
+- Q26. What are the types of RDD?
+- Q27. When should you use RDDs?
+- Q28. Transformations, actions, narrow and wide
+- Q29. map vs flatMap vs filter
+- Q30. collect() vs collectAsList() vs select()
+- Q31. Why are DataFrames faster than RDDs?
+- Q32. RDD vs DataFrame vs Dataset
+- Q33. Pivot and unpivot a DataFrame
+
+Chapters:
+0:00 Intro
+1:22 Q24. What is an RDD?
+2:09 Q25. How do you create an RDD?
+2:53 Q26. What are the types of RDD?
+3:38 Q27. When should you use RDDs?
+4:14 Q28. Transformations, actions, narrow and wide
+5:06 Q29. map vs flatMap vs filter
+5:44 Q30. collect() vs collectAsList() vs select()
+6:29 Q31. Why are DataFrames faster than RDDs?
+7:20 Q32. RDD vs DataFrame vs Dataset
+8:04 Q33. Pivot and unpivot a DataFrame
+8:53 Recap and exercise
+
+Next: Part 4 covers Q34 to Q43.
+
+Please note:
+- Topics follow a PySpark theory study guide by Shubham Wadekar. The explanations, examples and slides were written for this video.
+- Where common study notes are inaccurate or too strong, the video says so:
+- emptyRDD is a method call, so it needs brackets: sc.emptyRDD().
+- collectAsList is Scala and Java only. The typed Dataset API is not available in Python.
+- Small tables (for example the pivot, duplicates and key-count examples) are sample data made up for this video, and the results shown are computed from that data. They are not production data.
+- The PySpark and Spark code on the slides is illustrative and was not run for this video. Defaults and behaviour depend on your Spark version, so check your own cluster and the official documentation.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: Write down five transformations and five actions from memory, and mark which transformations are wide.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python and Microsoft Fabric.
+
+#PySpark #ApacheSpark #DataEngineering #InterviewQuestions

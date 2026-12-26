@@ -1,0 +1,40 @@
+Claude Developer Foundations practice questions 9 to 16 (Set 2): CLAUDE.md, shared vs personal settings, path-scoped rules, MCP scopes, plugins and marketplaces.
+Every question shows the scenario and four options, then the correct answer and why each of the other options is not correct.
+
+Set 2, part 2 of 6, in the "Claude Developer Foundations Prep" playlist (Set 1 has 53 questions in 5 videos). This video works through original practice questions 9 to 16 (8 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q9. Sharing coding rules with the whole team
+- Q10. Personal preferences that stay private
+- Q11. Rules that apply only to legacy code
+- Q12. Sharing an MCP server with every clone
+- Q13. Trying a personal variant of a shared MCP server
+- Q14. A personal model setting, not shared
+- Q15. A project plugin missing in a teammate's session
+- Q16. Updating a shared marketplace plugin
+
+Chapters:
+0:00 Intro
+1:00 Q9. Sharing coding rules with the whole team
+2:17 Q10. Personal preferences that stay private
+3:36 Q11. Rules that apply only to legacy code
+4:56 Q12. Sharing an MCP server with every clone
+6:25 Q13. Trying a personal variant of a shared MCP server
+7:47 Q14. A personal model setting, not shared
+9:08 Q15. A project plugin missing in a teammate's session
+10:24 Q16. Updating a shared marketplace plugin
+11:37 Answer key and exercise
+
+Next: Part 3 covers questions 17 to 24.
+
+Please note:
+- These are original practice questions written for this channel, in a scenario style. They are not the real exam and not an official Anthropic answer key. The answers are independently reasoned explanations.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Company names and scenarios are fictional. Features, names and defaults change over time, so check the official Claude documentation for current behaviour.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions

@@ -1,0 +1,48 @@
+PySpark interview questions and answers, Q14 to Q23: SparkContext vs SparkSession, repartition vs coalesce, cache vs persist, broadcast vs accumulator, shuffle, reduceByKey vs groupByKey.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
+
+Part 2 of 6 in the "PySpark Interview Questions" playlist (10 questions). It continues the earlier PySpark questions (Q1 to Q3).
+
+Questions covered:
+- Q14. What are the Spark components?
+- Q15. What is SparkContext?
+- Q16. What is SparkSession?
+- Q17. SparkContext vs SparkSession
+- Q18. repartition() vs coalesce()
+- Q19. cache() vs persist()
+- Q20. What is unpersist()?
+- Q21. Broadcast variable vs accumulator
+- Q22. What is shuffle in Spark?
+- Q23. groupByKey vs reduceByKey vs aggregateByKey
+
+Chapters:
+0:00 Intro
+1:18 Q14. What are the Spark components?
+2:08 Q15. What is SparkContext?
+2:46 Q16. What is SparkSession?
+3:35 Q17. SparkContext vs SparkSession
+4:16 Q18. repartition() vs coalesce()
+4:59 Q19. cache() vs persist()
+5:46 Q20. What is unpersist()?
+6:22 Q21. Broadcast variable vs accumulator
+7:10 Q22. What is shuffle in Spark?
+8:01 Q23. groupByKey vs reduceByKey vs aggregateByKey
+8:58 Recap and exercise
+
+Next: Part 3 covers Q24 to Q33.
+
+Please note:
+- Topics follow a PySpark theory study guide by Shubham Wadekar. The explanations, examples and slides were written for this video.
+- Where common study notes are inaccurate or too strong, the video says so:
+- groupByKey on an RDD returns key and iterable values. GroupedData belongs to the DataFrame groupBy.
+- local[n] sets the number of worker threads, not the number of partitions.
+- DataFrame cache() defaults to MEMORY_AND_DISK. RDD cache() defaults to MEMORY_ONLY.
+- Small tables (for example the pivot, duplicates and key-count examples) are sample data made up for this video, and the results shown are computed from that data. They are not production data.
+- The PySpark and Spark code on the slides is illustrative and was not run for this video. Defaults and behaviour depend on your Spark version, so check your own cluster and the official documentation.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: Take any job you know and mark where a shuffle happens. Then say which of cache or persist you would use, and why.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python and Microsoft Fabric.
+
+#PySpark #ApacheSpark #DataEngineering #InterviewQuestions

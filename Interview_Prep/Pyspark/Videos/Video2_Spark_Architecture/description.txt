@@ -1,0 +1,35 @@
+Q2. PySpark Interview: Explain the Spark Architecture
+
+How do you explain the Spark architecture in an interview? In this video you will name the parts of Spark (driver, cluster manager and executors), trace one job from your code down to stages and tasks, and see the idea on a small 12-row sample dataset split into 3 partitions.
+
+What you will learn:
+- What the driver, the cluster manager and the executors each do
+- How an action becomes a job, a job becomes stages, and a stage becomes tasks (one per partition)
+- How your code turns into a plan, and then into tasks that run on executors
+- How this looks on Databricks, and where to check it in the Spark UI
+- Common mistakes, such as collect() on a big DataFrame
+
+Chapters:
+0:00 Intro
+0:34 The interview question
+0:54 Spark architecture diagram
+1:15 Driver, cluster manager, executors
+1:38 Job, stage and task
+1:56 Sample data in 3 partitions
+2:16 Tasks and partial results
+2:42 From code to tasks
+2:59 Spark architecture on Databricks
+3:26 Common mistakes
+3:48 Recap and exercise
+
+Please note:
+- The dataset is a small sample created for this video, not production data.
+- The partial-sum example is simulated with pandas to illustrate the idea. It was not run on Spark.
+- The diagrams are simplified. Details can vary by Spark version, compute type and Databricks runtime, so check your own cluster.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: run a groupBy, open the Spark UI, count the stages, then compare the number of tasks in a stage with the number of partitions.
+
+Subscribe to Interview Ready DE for more Data Engineering interview prep: PySpark, Databricks, Azure Data Factory, SQL, Python and Microsoft Fabric.
+
+#PySpark #ApacheSpark #Databricks #DataEngineering

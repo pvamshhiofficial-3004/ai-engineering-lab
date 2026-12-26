@@ -1,0 +1,43 @@
+Claude Developer Foundations Prep: Q31-40 Explained
+
+Part 4 of 5 in the "Claude Developer Foundations Prep" playlist. This video works through practice questions 31 to 40 (10 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q31. Graph-based agent workflow
+- Q32. Accumulating tool outputs
+- Q33. AWS Bedrock integration
+- Q34. Claude Code project-level configuration
+- Q35. JSON format drift
+- Q36. Debugging inconsistent outputs
+- Q37. Prompt caching
+- Q38. Direct API integration versus abstraction
+- Q39. STDIO versus HTTP for local MCP
+- Q40. Managing multi-agent failures
+
+Chapters:
+0:00 Intro
+0:58 Q31. Graph-based agent workflow
+2:23 Q32. Accumulating tool outputs
+3:34 Q33. AWS Bedrock integration
+4:49 Q34. Claude Code project-level configuration
+6:08 Q35. JSON format drift
+7:19 Q36. Debugging inconsistent outputs
+8:39 Q37. Prompt caching
+9:52 Q38. Direct API integration versus abstraction
+11:12 Q39. STDIO versus HTTP for local MCP
+12:37 Q40. Managing multi-agent failures
+13:59 Answer key and exercise
+
+Next: Part 5 covers questions 41 to 53.
+
+Please note:
+- These are unofficial practice questions from a personal study guide. The answers are independently reasoned explanations, not an official Anthropic answer key, and this is not the official exam.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Some questions are judgement calls about good engineering practice. The video explains the reasoning so you can apply it to similar questions.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions

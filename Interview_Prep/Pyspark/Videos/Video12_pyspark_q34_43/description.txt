@@ -1,0 +1,47 @@
+PySpark interview questions and answers, Q34 to Q43: Spark schema, groupBy, DAG and lineage, PySpark vs pandas, data skew and how to fix it, optimization techniques.
+Each question is explained in plain language with a diagram, table or short code sample, for data engineering interviews.
+
+Part 4 of 6 in the "PySpark Interview Questions" playlist (10 questions). It continues the earlier PySpark questions (Q1 to Q3).
+
+Questions covered:
+- Q34. What is a Spark schema?
+- Q35. What is groupBy in Spark?
+- Q36. What is a Spark SQL DataFrame?
+- Q37. Why use a DataFrame?
+- Q38. Is PySpark faster than pandas?
+- Q39. What is a DAG, lineage and RDD lineage?
+- Q40. What is a pair RDD?
+- Q41. What is data skew?
+- Q42. How do you fix data skew?
+- Q43. Spark optimisation techniques
+
+Chapters:
+0:00 Intro
+1:22 Q34. What is a Spark schema?
+2:02 Q35. What is groupBy in Spark?
+2:39 Q36. What is a Spark SQL DataFrame?
+3:18 Q37. Why use a DataFrame?
+4:09 Q38. Is PySpark faster than pandas?
+4:56 Q39. What is a DAG, lineage and RDD lineage?
+5:47 Q40. What is a pair RDD?
+6:19 Q41. What is data skew?
+7:05 Q42. How do you fix data skew?
+7:57 Q43. Spark optimisation techniques
+8:51 Recap and exercise
+
+Next: Part 5 covers Q44 to Q53.
+
+Please note:
+- Topics follow a PySpark theory study guide by Shubham Wadekar. The explanations, examples and slides were written for this video.
+- Where common study notes are inaccurate or too strong, the video says so:
+- A DAG does have direction (directed acyclic graph).
+- PySpark is not always faster than pandas. For small data, pandas is often faster.
+- Small tables (for example the pivot, duplicates and key-count examples) are sample data made up for this video, and the results shown are computed from that data. They are not production data.
+- The PySpark and Spark code on the slides is illustrative and was not run for this video. Defaults and behaviour depend on your Spark version, so check your own cluster and the official documentation.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: Pick a join in a job you know. Count the rows per join key, and decide if it is skewed and which fix you would try first.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python and Microsoft Fabric.
+
+#PySpark #ApacheSpark #DataEngineering #InterviewQuestions

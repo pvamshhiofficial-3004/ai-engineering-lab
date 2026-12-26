@@ -1,0 +1,40 @@
+Claude Developer Foundations practice questions 33 to 40 (Set 2): model pinning, deprecations, model migration, evaluation design, LLM judges, regressions, model cost.
+Every question shows the scenario and four options, then the correct answer and why each of the other options is not correct.
+
+Set 2, part 5 of 6, in the "Claude Developer Foundations Prep" playlist (Set 1 has 53 questions in 5 videos). This video works through original practice questions 33 to 40 (8 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q33. Which model identifier belongs in production?
+- Q34. A deprecation notice arrives
+- Q35. Planning a model migration
+- Q36. Scoring several qualities of an answer
+- Q37. Comparing two prompt versions fairly
+- Q38. Testing that a tool is not called when it should not be
+- Q39. Output broke after a prompt update
+- Q40. Matching model size to the task
+
+Chapters:
+0:00 Intro
+1:01 Q33. Which model identifier belongs in production?
+2:20 Q34. A deprecation notice arrives
+3:33 Q35. Planning a model migration
+4:50 Q36. Scoring several qualities of an answer
+6:06 Q37. Comparing two prompt versions fairly
+7:24 Q38. Testing that a tool is not called when it should not be
+8:41 Q39. Output broke after a prompt update
+9:56 Q40. Matching model size to the task
+11:15 Answer key and exercise
+
+Next: Part 6 covers questions 41 to 48.
+
+Please note:
+- These are original practice questions written for this channel, in a scenario style. They are not the real exam and not an official Anthropic answer key. The answers are independently reasoned explanations.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Company names and scenarios are fictional. Features, names and defaults change over time, so check the official Claude documentation for current behaviour.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions

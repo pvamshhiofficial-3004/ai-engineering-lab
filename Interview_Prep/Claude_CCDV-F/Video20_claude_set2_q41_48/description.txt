@@ -1,0 +1,40 @@
+Claude Developer Foundations practice questions 41 to 48 (Set 2): memory tool, long context, streaming, Amazon Bedrock, credentials, prompt injection in tool results, subagents, rate limits.
+Every question shows the scenario and four options, then the correct answer and why each of the other options is not correct.
+
+Set 2, part 6 of 6, in the "Claude Developer Foundations Prep" playlist (Set 1 has 53 questions in 5 videos). This video works through original practice questions 41 to 48 (8 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q41. Remembering a briefing across new conversations
+- Q42. A conversation that keeps growing
+- Q43. Showing the answer while it is being written
+- Q44. Company policy requires AWS
+- Q45. Credentials for an unattended monthly job
+- Q46. Instructions inside a web page that Claude fetched
+- Q47. Keeping noisy research out of the main thread
+- Q48. Handling a 429 rate-limit response
+
+Chapters:
+0:00 Intro
+1:01 Q41. Remembering a briefing across new conversations
+2:27 Q42. A conversation that keeps growing
+3:43 Q43. Showing the answer while it is being written
+4:53 Q44. Company policy requires AWS
+6:13 Q45. Credentials for an unattended monthly job
+7:31 Q46. Instructions inside a web page that Claude fetched
+8:56 Q47. Keeping noisy research out of the main thread
+10:10 Q48. Handling a 429 rate-limit response
+11:32 Answer key and exercise
+
+This is the last part of Set 2.
+
+Please note:
+- These are original practice questions written for this channel, in a scenario style. They are not the real exam and not an official Anthropic answer key. The answers are independently reasoned explanations.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Company names and scenarios are fictional. Features, names and defaults change over time, so check the official Claude documentation for current behaviour.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions

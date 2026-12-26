@@ -1,0 +1,32 @@
+Spark Shuffle Explained with a 12-Row Example on Databricks
+
+What is a shuffle in PySpark, and why does it matter in a Databricks interview? In this video you will take a small 12-row sample dataset, find the shuffle in the query plan, and learn how to explain it in your own words.
+
+What you will learn:
+- Narrow vs wide transformations
+- What a shuffle is and where it shows up (the Exchange line in explain(), and the stage boundary in the Spark UI)
+- How to reduce shuffles: filter early and broadcast small tables
+- One practice exercise to try on your own join
+
+Chapters:
+0:00 Intro
+0:33 The interview question
+0:51 Narrow vs wide transformations
+1:22 Sample dataset
+1:37 Narrow: filter and explain()
+1:56 Wide: groupBy and the Exchange line
+2:19 Stages in the Spark UI
+2:49 Shuffle partitions setting
+3:08 Common mistake
+3:32 Recap and exercise
+
+Please note:
+- The dataset is a small sample created for this video, not production data.
+- The explain() plans and Spark UI diagrams are simplified illustrations. Your output will differ, and adaptive query execution can change how plans look. Check the behaviour on your own cluster and runtime version.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: run explain() on one of your own joins, count the Exchange lines, then add broadcast() on the small side and count again.
+
+Subscribe to Interview Ready DE for more Data Engineering interview prep: PySpark, Databricks, Azure Data Factory, SQL, Python and Microsoft Fabric.
+
+#PySpark #Databricks #DataEngineering #InterviewPreparation

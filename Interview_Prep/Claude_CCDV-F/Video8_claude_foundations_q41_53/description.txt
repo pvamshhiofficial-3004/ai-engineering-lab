@@ -1,0 +1,49 @@
+Claude Developer Foundations Prep: Q41-53 Explained
+
+Part 5 of 5 in the "Claude Developer Foundations Prep" playlist. This video works through practice questions 41 to 53 (13 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q41. Claude Code in CI/CD
+- Q42. Pull-request review
+- Q43. Two-stage support-ticket workflow
+- Q44. Structured JSON for downstream systems
+- Q45. Enforcing a content policy
+- Q46. Scoping Claude Code hooks
+- Q47. Configuration management
+- Q48. Context isolation
+- Q49. Whole-document versus chunked processing
+- Q50. Translating business requirements
+- Q51. API parameter deprecation
+- Q52. Orchestrator and subagent pattern
+- Q53. Tool-schema validation
+
+Chapters:
+0:00 Intro
+0:59 Q41. Claude Code in CI/CD
+2:16 Q42. Pull-request review
+3:29 Q43. Two-stage support-ticket workflow
+4:45 Q44. Structured JSON for downstream systems
+5:59 Q45. Enforcing a content policy
+7:16 Q46. Scoping Claude Code hooks
+8:29 Q47. Configuration management
+9:46 Q48. Context isolation
+11:00 Q49. Whole-document versus chunked processing
+12:18 Q50. Translating business requirements
+13:32 Q51. API parameter deprecation
+14:49 Q52. Orchestrator and subagent pattern
+16:08 Q53. Tool-schema validation
+17:28 Answer key and exercise
+
+This is the last part of the series.
+
+Please note:
+- These are unofficial practice questions from a personal study guide. The answers are independently reasoned explanations, not an official Anthropic answer key, and this is not the official exam.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Some questions are judgement calls about good engineering practice. The video explains the reasoning so you can apply it to similar questions.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions
