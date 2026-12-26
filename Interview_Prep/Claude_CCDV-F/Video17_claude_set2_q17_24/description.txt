@@ -1,0 +1,40 @@
+Claude Developer Foundations practice questions 17 to 24 (Set 2): prompt caching, session isolation, prompt injection, system prompt rules, grounding with quotes, few-shot, structured output.
+Every question shows the scenario and four options, then the correct answer and why each of the other options is not correct.
+
+Set 2, part 3 of 6, in the "Claude Developer Foundations Prep" playlist (Set 1 has 53 questions in 5 videos). This video works through original practice questions 17 to 24 (8 questions). For each question you get the concept behind it, the correct option, and a reason why each of the other options is not correct.
+
+Questions covered:
+- Q17. Where to place the cache breakpoint
+- Q18. Why the cache never hits
+- Q19. Two shoppers see each other's profile
+- Q20. Instructions hidden in an uploaded document
+- Q21. A rule that fades after many turns
+- Q22. Grounding answers in the source text
+- Q23. Choosing few-shot examples
+- Q24. Getting reliably structured output
+
+Chapters:
+0:00 Intro
+1:01 Q17. Where to place the cache breakpoint
+2:31 Q18. Why the cache never hits
+3:49 Q19. Two shoppers see each other's profile
+5:12 Q20. Instructions hidden in an uploaded document
+6:33 Q21. A rule that fades after many turns
+7:50 Q22. Grounding answers in the source text
+9:10 Q23. Choosing few-shot examples
+10:29 Q24. Getting reliably structured output
+11:45 Answer key and exercise
+
+Next: Part 4 covers questions 25 to 32.
+
+Please note:
+- These are original practice questions written for this channel, in a scenario style. They are not the real exam and not an official Anthropic answer key. The answers are independently reasoned explanations.
+- This channel is not affiliated with or endorsed by Anthropic. Features and best practices change, so check the official documentation for current behaviour.
+- Company names and scenarios are fictional. Features, names and defaults change over time, so check the official Claude documentation for current behaviour.
+- The voiceover in this video is synthetic (AI-generated).
+
+Practice exercise: pick the three questions you found hardest and explain each concept aloud in your own words, in about one minute.
+
+Subscribe to Interview Ready DE for more interview preparation: Azure data engineering, PySpark, Databricks, SQL, Python, Microsoft Fabric and AI.
+
+#Claude #ClaudeAPI #AIEngineering #PracticeQuestions
